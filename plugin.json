@@ -1,0 +1,12 @@
+{
+  "name": "quota-monitor",
+  "displayName": "額度監控",
+  "description": "即時顯示 Antigravity 中 Gemini 與 Claude / GPT 模型的 5 小時與每週剩餘額度，提供側邊面板常駐監看、精簡縮小模式與綠黃紅色階警示。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打開模型額度監控面板",
+    "查詢目前 Gemini 與 Claude/GPT 的 5 小時與每週剩餘額度",
+    "幫我檢查哪一組模型額度最快重置"
+  ]
+}
